@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loop</title>
+</head>
+<body>
+    <script>
+//for loop:
+
+//print numbers from 1 to 10
+for(let i=1 ; i<=10 ; i++){
+    console.log(i)
+}
+
+//print all even numbers from 1 to 20
+for(let i=0 ; i<=20 ; i+=2){
+    console.log(i)
+}
+
+// write a program to display the multiplication table of 5
+for(let j=5; j<=50 ; j+=5){
+    console.log(j)
+}
+
+//calculate the sum of numbers from 1 to 50
+let sum1 =0
+for(let i=1 ; i<=50 ;i++ ){
+    sum1+=i
+   }
+console.log(sum1);
+
+//print numbers in reverse order ftom 10 to 1
+for(let i=10 ; i>=0 ; i--){
+    console.log(i)
+}
+
+//    while loop
+
+//print numbers from 1 to 10 
+
+let i=1;
+while(i<=10){
+    console.log(i);
+    i++;
+}
+
+//print all odd number from 1 to 20
+let j=1;
+while(j<=20){
+    console.log(j);
+    j+=2;
+}
+
+//calculate the sum of numbers from 1 to 100
+let sum=0
+let k=1;
+while(k<=100){
+    sum+=k
+k++;
+}
+console.log(sum);
+
+//print numbers in reverse order from 10 to 1
+let l=10;
+while(l>=0){
+    console.log(l);
+    l--;
+}
+
+//create a password checker that keeps asking the user until they enter the correct password (admin123)
+ let password;
+ while(true){
+password = prompt("enter password")
+if (password==="admin555")
+ {
+    alert("correct password");
+ break;
+ }
+    else{
+    alert("incorrect password !try again")      
+    }
+ }
+
+    </script>
+</body>
+</html>
